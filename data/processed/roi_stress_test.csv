@@ -1,0 +1,17 @@
+group,scenario,net_saving,roi_pct
+High only,Base,289505,469.6
+High only,Cautious,72828,70.9
+High only,Pessimistic,-76611,-46.6
+High only,Severe,-146974,-71.5
+Medium only,Base,54138,107.5
+Medium only,Cautious,-31696,-37.8
+Medium only,Pessimistic,-108193,-80.5
+Medium only,Severe,-150482,-89.6
+High + Medium,Base,343644,306.8
+High + Medium,Cautious,41132,22.0
+High + Medium,Pessimistic,-184804,-61.9
+High + Medium,Severe,-297456,-79.7
+Everyone,Base,289581,137.1
+Everyone,Cautious,-101714,-28.9
+Everyone,Pessimistic,-438222,-77.8
+Everyone,Severe,-620821,-88.1

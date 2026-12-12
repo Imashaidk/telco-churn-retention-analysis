@@ -1,0 +1,6 @@
+group,break_even_success_pct,break_even_offer_cost,break_even_months,safety_margin
+High only,5.27,170.88,2.11,5.7
+Medium only,14.46,62.24,5.78,2.1
+Low only,65.88,13.66,26.35,0.5
+High + Medium,7.38,122.03,2.95,4.1
+Everyone,12.66,71.12,5.06,2.4

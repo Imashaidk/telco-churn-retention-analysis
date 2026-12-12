@@ -1,0 +1,5 @@
+assumption,value
+Offer cost per customer,30
+Success rate (middle case),0.3
+Success rates tested,"[0.2, 0.3, 0.4]"
+Months of income kept per saved customer,12

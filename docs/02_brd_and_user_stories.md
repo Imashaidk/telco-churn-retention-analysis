@@ -465,8 +465,8 @@ The work is accepted when all Must requirements pass and at least 80 percent of 
 ## 16. Open Issues
 | ID | Issue | Owner | Status |
 |---|---|---|---|
-| OI-1 | Choose the offer cost per customer for the base case | Analyst | Open |
-| OI-2 | Confirm the final model choice after testing | Analyst | Open |
+| OI-1 | Choose the offer cost per customer for the base case | Analyst | Closed. Set to 30 per customer as an estimate and tested up to 150 |
+| OI-2 | Confirm the final model choice after testing | Analyst | Closed. Weighted logistic regression chosen |
 | OI-3 | Add the academic reviewer to the approval table | Analyst | Open |
 
 ---
