@@ -18,3 +18,6 @@ Thumbs.db
 
 # Editor settings
 .vscode/
+
+# Database files
+*.db
